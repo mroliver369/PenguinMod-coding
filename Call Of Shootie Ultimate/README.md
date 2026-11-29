@@ -37,6 +37,37 @@ All **30 milestone versions (`V1.0` through `V30.0`)** of **Call Of Shootie Ulti
 | **V29.0** | `Shooting_Game_Demo_Fixed V29.0.pmp` | Thanksgiving Event (Nov 1–25) with 1-in-1,000,000 per-second `"Gobble, Gobble, Happy Thanksgiving!"` Turkey pop-up + `[2026]` / `[2027]` year signs on all event cards |
 | **V30.0** | `Shooting_Game_Demo_Fixed V30.0.pmp` | **Latest Build** — Atomic Daily checked-off UI fix (zero flicker) & instant Lobby startup on Flag click (zero gun arena flash) |
 
+## Included V20.x Sub-Versions (`V20.1.1` – `V20.9`)
+
+| Version | File | Highlights |
+| :---: | --- | --- |
+| **V20.1.1** | `Shooting_Game_Demo_Fixed V20.1.1.pmp` | Grenade prototype snapshot |
+| **V20.1.2** | `Shooting_Game_Demo_Fixed V20.1.2.pmp` | Grenade collision & arc fix |
+| **V20.1.3** | `Shooting_Game_Demo_Fixed V20.1.3.pmp` | Combat & movement tuning pass |
+| **V20.1.4** | `Shooting_Game_Demo_Fixed V20.1.4.pmp` | Gulag stabilization pass |
+| **V20.1.5** | `Shooting_Game_Demo_Fixed V20.1.5.pmp` | Health UI alignment fix |
+| **V20.1.6** | `Shooting_Game_Demo_Fixed V20.1.6.pmp` | Weapon damage balance pass |
+| **V20.1.7** | `Shooting_Game_Demo_Fixed V20.1.7.pmp` | Early Squad system snapshot |
+| **V20.1.8** | `Shooting_Game_Demo_Fixed V20.1.8.pmp` | Front-relative layer stack polish |
+| **V20.1.9** | `Shooting_Game_Demo_Fixed V20.1.9.pmp` | Initial Kill Feed build |
+| **V20.2.0** | `Shooting_Game_Demo_Fixed V20.2.0.pmp` | Squad Gulag HUD snapshot |
+| **V20.2.1** | `Shooting_Game_Demo_Fixed V20.2.1.pmp` | Top Stats HUD overlay |
+| **V20.2.2** | `Shooting_Game_Demo_Fixed V20.2.2.pmp` | Buildings & tactical map integration |
+| **V20.2.3** | `Shooting_Game_Demo_Fixed V20.2.3.pmp` | 3D depth sorting & ADS aim polish |
+| **V20.2.4** | `Shooting_Game_Demo_Fixed V20.2.4.pmp` | Bot AI & Final Victory flow |
+| **V20.2.5** | `Shooting_Game_Demo_Fixed V20.2.5.pmp` | FFA Boss polish pass |
+| **V20.2.6** | `Shooting_Game_Demo_Fixed V20.2.6.pmp` | MW4 Lobby checkpoint |
+| **V20.2.7** | `Shooting_Game_Demo_Fixed V20.2.7.pmp` | Tactical BGM & SFX checkpoint |
+| **V20.2.8** | `Shooting_Game_Demo_Fixed V20.2.8.pmp` | Call Of Shootie Hub checkpoint |
+| **V20.2.9** | `Shooting_Game_Demo_Fixed V20.2.9.pmp` | Initial Events Hub screen |
+| **V20.3.1** | `Shooting_Game_Demo_Fixed V20.3.1.pmp` | Initial Challenges Tab build |
+| **V20.4** | `Shooting_Game_Demo_Fixed V20.4.pmp` | Rotating Daily & Hardcore Ultimate Challenges |
+| **V20.5** | `Shooting_Game_Demo_Fixed V20.5.pmp` | Initial Weapon Wraps Store |
+| **V20.6** | `Shooting_Game_Demo_Fixed V20.6.pmp` | All 12 Weapon Wraps & 5 Pets Store |
+| **V20.7** | `Shooting_Game_Demo_Fixed V20.7.pmp` | Easter Event Part 1 (Calendar, Events Card & Bunny Bots) |
+| **V20.8** | `Shooting_Game_Demo_Fixed V20.8.pmp` | Easter Event Part 2 (Egg Drops, Egg Gun & Egg Pets) |
+| **V20.9** | `Shooting_Game_Demo_Fixed V20.9.pmp` | Latest stability & instant-Lobby build |
+
 ## How to Play in PenguinMod
 1. Download `Shooting_Game_Demo_Fixed V30.0.pmp` (or any earlier version you want to try).
 2. Open [PenguinMod Studio](https://studio.penguinmod.com/editor.html).
