@@ -6,15 +6,15 @@ All **30 milestone versions (`V1.0` through `V30.0`)** of **Call Of Shootie Ulti
 
 | Version | File | Highlights |
 | :---: | --- | --- |
-| **V1.0** | `Shooting_Game_Demo_Fixed V1.0.pmp` | Original Shooting Game Demo base build |
-| **V2.0** | `Shooting_Game_Demo_Fixed V2.0.pmp` | Fixed AK-47 aiming, recoil, and shooting mechanics |
-| **V3.0** | `Shooting_Game_Demo_Fixed V3.0.pmp` | Ammo UI and magazine counter HUD |
-| **V4.0** | `Shooting_Game_Demo_Fixed V4.0.pmp` | Weapon reload system and reload timer bar |
-| **V5.0** | `Shooting_Game_Demo_Fixed V5.0.pmp` | 3D Throwable Grenade with parabolic arc and aim arm |
-| **V6.0** | `Shooting_Game_Demo_Fixed V6.0.pmp` | Explosive blast damage, Health UI, and red damage flash |
-| **V7.0** | `Shooting_Game_Demo_Fixed V7.0.pmp` | 3D Gulag 1v1 cutscene, Gulag arena, and Skydrop parachute |
-| **V8.0** | `Shooting_Game_Demo_Fixed V8.0.pmp` | Gulag Pistol weapon and Gulag Robot 1v1 combat |
-| **V9.0** | `Shooting_Game_Demo_Fixed V9.0.pmp` | 100 HP enemy overhaul and balanced weapon damage |
+| **V01.0** | `Shooting_Game_Demo_Fixed V01.0.pmp` | Original Shooting Game Demo base build |
+| **V02.0** | `Shooting_Game_Demo_Fixed V02.0.pmp` | Fixed AK-47 aiming, recoil, and shooting mechanics |
+| **V03.0** | `Shooting_Game_Demo_Fixed V03.0.pmp` | Ammo UI and magazine counter HUD |
+| **V04.0** | `Shooting_Game_Demo_Fixed V04.0.pmp` | Weapon reload system and reload timer bar |
+| **V05.0** | `Shooting_Game_Demo_Fixed V05.0.pmp` | 3D Throwable Grenade with parabolic arc and aim arm |
+| **V06.0** | `Shooting_Game_Demo_Fixed V06.0.pmp` | Explosive blast damage, Health UI, and red damage flash |
+| **V07.0** | `Shooting_Game_Demo_Fixed V07.0.pmp` | 3D Gulag 1v1 cutscene, Gulag arena, and Skydrop parachute |
+| **V08.0** | `Shooting_Game_Demo_Fixed V08.0.pmp` | Gulag Pistol weapon and Gulag Robot 1v1 combat |
+| **V09.0** | `Shooting_Game_Demo_Fixed V09.0.pmp` | 100 HP enemy overhaul and balanced weapon damage |
 | **V10.0** | `Shooting_Game_Demo_Fixed V10.0.pmp` | Headshot, torso, and limb hitzones with Hit Feed |
 | **V11.0** | `Shooting_Game_Demo_Fixed V11.0.pmp` | Autonomous bot AI movement, targeting, and enemy grenades |
 | **V12.0** | `Shooting_Game_Demo_Fixed V12.0.pmp` | Squad teams and tactical squad minimap indicators |
