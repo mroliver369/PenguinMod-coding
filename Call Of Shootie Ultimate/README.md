@@ -1,18 +1,18 @@
-# Call Of Shootie Ultimate — Full Version Changelog (`V01.0` – `V32.0` + `V20.x`)
+# Call Of Shootie Ultimate — Full Version Changelog (`V01.0` – `V33.0` + `V20.x`)
 
-Complete archive of all **58 playable PenguinMod builds** of **Call Of Shootie Ultimate** (`Shooting_Game_Demo_Fixed.pmp`), detailing exactly what was **Added**, **Changed/Fixed**, and **Removed** in every update!
+Complete archive of all **59 playable PenguinMod builds** of **Call Of Shootie Ultimate** (`Shooting_Game_Demo_Fixed.pmp`), detailing exactly what was **Added**, **Changed/Fixed**, and **Removed** in every update!
 
 ---
 
 ## How to Play in PenguinMod
-1. Click any `.pmp` file below (we recommend the latest build: **[Shooting_Game_Demo_Fixed V32.0.pmp](./Shooting_Game_Demo_Fixed%20V32.0.pmp)**) and click **Download raw file**.
+1. Click any `.pmp` file below (we recommend the latest build: **[Shooting_Game_Demo_Fixed V33.0.pmp](./Shooting_Game_Demo_Fixed%20V33.0.pmp)**) and click **Download raw file**.
 2. Open [PenguinMod Studio](https://studio.penguinmod.com/editor.html).
 3. Click **File → Load from your computer** and select the downloaded `.pmp` file.
-4. Click the **Green Flag** to choose your username, load your Cloud Save, and launch into the **Call Of Shootie Ultimate** Lobby!
+4. Click the **Green Flag** — first time you'll pick your username, and every time you leave and come back it **auto-logs you in** and restores your saved progress! *(Press `U` in the Lobby anytime to switch users.)*
 
 ---
 
-## Main Milestone Versions (`V01.0` – `V32.0`)
+## Main Milestone Versions (`V01.0` – `V33.0`)
 
 | Version | Download | Added | Changed / Fixed | Removed |
 | :---: | --- | --- | --- | --- |
@@ -47,7 +47,8 @@ Complete archive of all **58 playable PenguinMod builds** of **Call Of Shootie U
 | **V29.0** | [V29.0](./Shooting_Game_Demo_Fixed%20V29.0.pmp) | **Thanksgiving Event** (Nov 1–25, placed after Leprechaun Day), `Turkey Popup` sprite with `1 in 1,000,000` per-second `"Gobble, Gobble, Happy Thanksgiving!"` pop-up & custom `turkey_gobble` audio, plus **`[2026]`** sign on Christmas and **`[2027]`** signs on all 5 events in 2027 | Extended Events tab scroll to fit all 6 seasonal events cleanly | — |
 | **V30.0** | [V30.0](./Shooting_Game_Demo_Fixed%20V30.0.pmp) | Atomic `dailyDoneCnt` calculation (`dailyDone[1..4]` sum in 1 frame) and instant Frame-0 Lobby boot | Fixed Lobby Daily blue box counter flickering (`1↔0`, `3↔4`) and initialized `GameState = 7` from block #1 | **Removed mid-loop `dailyDoneCnt` reset** and **removed split-second Gun Arena flash** on Green/Blue Flag click |
 | **V31.0** | [V31.0](./Shooting_Game_Demo_Fixed%20V31.0.pmp) | Startup **Cloud Username Login** screen (`GameState = 12`), **9 pure-numeric Cloud Variables** (`☁ Save1`–`☁ Save8` + `☁ NextSlot`) auto-saving XP, Coins, Playtime, Kills, Deaths, Pets, Wraps, Egg Gun & Claimed Rewards, plus crimson **`<YourUsername> died to <BotUsername>`** elimination banner across all 48 bots, 10 bosses, Gulag opponents & grenades | Boots directly into Cloud Login before Lobby; displays your `PlayerName` badge in Lobby | Non-persistent local-only progress & anonymous death notices |
-| **V32.0** | [V32.0](./Shooting_Game_Demo_Fixed%20V32.0.pmp) | **Latest Build** — Real-username Kill Feed rows (`KillFeed1` & `KillFeed2`) showing **`<YourUsername> [Weapon] <BotUsername>`** whenever you eliminate a bot or boss (and `<BotUsername> [Weapon] <YourUsername>` on death) across all 14 weapons | Shifted bot-vs-bot SVG Kill Feed rows cleanly beneath player Kill Feed rows | **Removed all hardcoded `"Player 1"` labels** from `Kill Feed` (`kfk_0`, `kfv_0`) and `Tactical Map` |
+| **V32.0** | [V32.0](./Shooting_Game_Demo_Fixed%20V32.0.pmp) | Real-username Kill Feed rows (`KillFeed1` & `KillFeed2`) showing **`<YourUsername> [Weapon] <BotUsername>`** whenever you eliminate a bot or boss (and `<BotUsername> [Weapon] <YourUsername>` on death) across all 14 weapons | Shifted bot-vs-bot SVG Kill Feed rows cleanly beneath player Kill Feed rows | **Removed all hardcoded `"Player 1"` labels** from `Kill Feed` (`kfk_0`, `kfv_0`) and `Tactical Map` |
+| **V33.0** | [V33.0](./Shooting_Game_Demo_Fixed%20V33.0.pmp) | **Latest Build** — Persistent browser **Local Storage (`localstorage`) + Cloud Variables** hybrid save system: automatically remembers your username when you leave and come back, auto-restores all XP, Coins, Playtime, Kills, Deaths, Pets, Wraps, Egg Gun & Claimed Rewards across sessions/reloads, plus press **`[U]`** in Lobby to switch users anytime | Auto-login skips re-typing your username on return and syncs local & cloud saves every 2s | Having to re-type your username or losing local progress when closing/reopening the game |
 
 ---
 
